@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "D:\\Python\\Python313\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "files.autoSave": "afterDelay",
+  "editor.fontSize": 15,
+  "editor.tabSize": 4,
+  "code-runner.runInTerminal": false,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}
